@@ -6,14 +6,14 @@ Applied 2026-10-20: `skillListingBudgetFraction` 0.01 → 0.03. Measured in a re
 
 **127 skills on** (Claude picks them by itself; 16 Remotion/suite members listed by name only), **343 off** (hidden, not deleted — remove the line from `skillOverrides` to bring one back).
 
-Plugins (superpowers, ponytail, kicad-happy, universal-modder, founder-skill, instagram-agent, brag, day-trader-skill, rea) are on as whole units: `skillOverrides` can't switch single plugin skills. Your own skills, git-finder and project-kickoff are never touched.
+Plugins (superpowers, ponytail, kicad-happy, universal-modder, founder-skill, instagram-agent, brag, day-trader-skill, rea, unslop) are on as whole units: `skillOverrides` can't switch single plugin skills. Your own skills, git-finder and project-kickoff are never touched.
 
 Backup: `~/.claude/settings.json.bak-2026-10-20-before-skill-curation`.
 
 | Job | On | Skills |
 |---|---|---|
 | Core workflow | 21 | spec-gated-build, evidence-debug, ship-clean, claude-context-pdf, skill-security-auditor, skill-tester, using-superpowers, brainstorming, systematic-debugging, writing-plans, executing-plans, verification-before-completion, test-driven-development, requesting-code-review, receiving-code-review, finishing-a-development-branch, writing-skills, ponytail, ponytail-review, ponytail-audit, ponytail-debt |
-| Website / UI | 11 | impeccable, design-taste-frontend, emil-design-eng, ai-design-skills-cheat-sheet, ui-screenshot-loop, a11y-audit, break-ui, design-md-reference, senior-fullstack, vercel-react-best-practices, deploy-to-vercel |
+| Website / UI | 12 | unslop (plugin, added 2026-12-01), impeccable, design-taste-frontend, emil-design-eng, ai-design-skills-cheat-sheet, ui-screenshot-loop, a11y-audit, break-ui, design-md-reference, senior-fullstack, vercel-react-best-practices, deploy-to-vercel |
 | 2D animation / video | 16 | animate, review-animations, animation-performance, remotion-best-practices, remotion-captions, remotion-create, remotion-docs, remotion-interactivity, remotion-maps, remotion-markup, remotion-multimedia, remotion-render, remotion-saas, remotion-studio, remotion-upgrade, brag |
 | 3D model | 1 | parametric-3d-printing |
 | Circuits | 11 | kicad, spice, emc, bom, datasheets, jlcpcb, lcsc, digikey, mouser, element14, pcbway |
